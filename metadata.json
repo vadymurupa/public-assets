@@ -1,0 +1,26 @@
+{
+  "name": "Minecraft",
+  "symbol": "MNCFT",
+  "description": "Utility token on Solana",
+  "image": "https://raw.githubusercontent.com/vadymurupa/public-assets/main/logo.png",
+  "external_url": "https://example.com",
+  "seller_fee_basis_points": 0,
+  "attributes": [
+    { "trait_type": "type", "value": "utility" }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/vadymurupa/public-assets/main/logo.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  },
+  "creators": [
+    {
+      "address": "BSrH9DooRBkTetTudpk3LwMknK2qiDNauLN8KQd1guvD",
+      "share": 100
+    }
+  ]
+}
